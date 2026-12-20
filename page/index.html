@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>12B Shopping Mall</title>
+    
+    <!-- 1. Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="../js/script.js" defer></script>
+    
+    <!-- 2. 커스텀 CSS 연결 -->
+    <link rel="stylesheet" href="../css/style.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Noto Sans KR', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- 네비게이션 바 -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="text-2xl font-bold text-blue-600">12B Mall</div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#" class="hover:text-blue-600">홈</a>
+                    <a href="#" class="hover:text-blue-600">신상품</a>
+                    <a href="#" class="hover:text-blue-600">베스트</a>
+                    <a href="#" class="hover:text-blue-600">이벤트</a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <button class="hover:text-blue-600">🔍</button>
+                    <button class="hover:text-blue-600">🛒</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 히어로 섹션 (메인 배너) -->
+    <header class="relative bg-blue-100 py-20 px-4">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-8 md:mb-0">
+                <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-4">
+                    당신의 일상을 <br><span class="text-blue-600">특별하게</span>
+                </h1>
+                <p class="text-lg text-gray-600 mb-8">지금 12B 몰에서 가장 트렌디한 아이템을 만나보세요.</p>
+                <a href="#products" class="bg-blue-600 text-white px-8 py-3 rounded-full font-bold hover:bg-blue-700 transition">쇼핑하기</a>
+            </div>
+            <div class="md:w-1/2">
+                <!-- 여기에 나중에 실제 이미지를 넣으세요 -->
+                <div class="w-full h-80 bg-gray-300 rounded-lg flex items-center justify-center text-gray-500">
+                    [메인 이미지 영역]
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 특징 섹션 -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">왜 12B Mall인가요?</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-6 border rounded-lg text-center">
+                    <div class="text-4xl mb-4">🚀</div>
+                    <h3 class="text-xl font-bold mb-2">빠른 배송</h3>
+                    <p class="text-gray-500">주문 후 가장 빠르게 당신의 문 앞까지.</p>
+                </div>
+                <div class="p-6 border rounded-lg text-center">
+                    <div class="text-4xl mb-4">💎</div>
+                    <h3 class="text-xl font-bold mb-2">프리미엄 품질</h3>
+                    <p class="text-gray-500">엄선된 소재와 완벽한 마감을 보장합니다.</p>
+                </div>
+                <div class="p-6 border rounded-lg text-center">
+                    <div class="text-4xl mb-4">🎁</div>
+                    <h3 class="text-xl font-bold mb-2">특별한 혜택</h3>
+                    <p class="text-gray-500">신규 가입 시 즉시 사용 가능한 쿠폰 증정.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 상품 미리보기 섹션 -->
+    <section id="products" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-8">인기 상품 Preview</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <!-- 상품 카드 1 -->
+                <div class="product-card bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+                    <div class="w-full h-48 bg-gray-200 mb-4 rounded-lg"></div>
+                    <h4 class="font-bold">상품 이름 1</h4>
+                    <p class="text-blue-600">₩10,000</p>
+                </div>
+                <!-- 상품 카드 2 -->
+                <div class="product-card bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+                    <div class="w-full h-48 bg-gray-200 mb-4 rounded-lg"></div>
+                    <h4 class="font-bold">상품 이름 2</h4>
+                    <p class="text-blue-600">₩20,000</p>
+                </div>
+                <!-- 상품 카드 3 -->
+                <div class="product-card bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+                    <div class="w-full h-48 bg-gray-200 mb-4 rounded-lg"></div>
+                    <h4 class="font-bold">상품 이름 3</h4>
+                    <p class="text-blue-600">₩30,000</p>
+                </div>
+                <!-- 상품 카드 4 -->
+                <div class="product-card bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+                    <div class="w-full h-48 bg-gray-200 mb-4 rounded-lg"></div>
+                    <h4 class="font-bold">상품 이름 4</h4>
+                    <p class="text-blue-600">₩40,000</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 푸터 -->
+    <footer class="bg-gray-900 text-white py-10 mt-10">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p>© 2023 12B Mall. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>관리자 페이지</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">관리자 페이지</h1>
+        
+        <!-- 로그인 섹션 -->
+        <div id="login-section" class="card">
+            <p>관리자 비밀번호를 입력하세요:</p>
+            <input type="password" id="admin-password" placeholder="비밀번호 입력">
+            <button id="login-btn">관리자 접속</button>
+        </div>
+
+        <!-- 관리자 패널 (초기에는 숨겨짐) -->
+        <div id="admin-panel" class="card hidden">
+            <h2>관리자 패널</h2>
+            <div class="add-product-form">
+                <input type="text" id="product-name" placeholder="상품 이름 입력">
+                <button id="add-product-btn">상품 추가</button>
+            </div>
+            <p>현재 관리자 모드입니다. 상품을 추가해보세요!</p>
+        </div>
+
+        <hr>
+
+        <!-- 상품 목록 섹션 -->
+        <div id="product-list-section">
+            <h2>상품 목록</h2>
+            <ul id="product-list">
+                <!-- 상품이 여기에 추가됩니다 -->
+            </ul>
+        </div>
+        
+        <button onclick="location.href='index.html'" style="margin-top: 20px; background-color: #6c757d;">홈으로 돌아가기</button>
+    </div>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
